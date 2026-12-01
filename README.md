@@ -6,7 +6,8 @@ Carpeta de arte de Brétema, un juego de exploración ambientado en una costa ga
 
 | Carpeta | Contenido |
 |---|---|
-| `00-biblia/` | Biblia de arte en Markdown |
+| `00-biblia/` | Vision general del videojuego  |
+| `01-referencias/` | Tablero de referencias, ideas , observaciones ,decisiones de diseño |
 
 ## Autor/a
 
